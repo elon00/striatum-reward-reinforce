@@ -1,0 +1,8 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms striatum_reward_reinforce_reentrancy_blocked
+#print axioms striatum_reward_reinforce_underpaid_rejected
+#print axioms striatum_reward_reinforce_zero_owner_rejected
+#print axioms striatum_reward_reinforce_mint_preserves_cap
+#print axioms striatum_reward_reinforce_mint_conserves_supply_diff
+end LeanVerify
